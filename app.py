@@ -1154,7 +1154,7 @@ REGIONES = {
     "🌏 Asia-Pacífico":    ["🇯🇵 Nikkei 225", "🇭🇰 Hang Seng", "🇦🇺 ASX 200", "🇰🇷 KOSPI", "🇮🇳 BSE Sensex"],
     "🌎 América":          ["🇨🇦 TSX", "🇧🇷 Bovespa", "🇲🇽 IPC México"],
     "🪙 Otros":            ["🪙 Crypto", "🛢️ Materias Primas", "📊 Futuros", "📈 Índices CFD"],
-
+    "🏦 Cuentas Fondeadas":["🏦 FTMO", "🟠 DARWINEX", "🔵 ORION FUNDED"],
     "💱 Divisas":          ["💱 Divisas"],
 }
 
